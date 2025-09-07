@@ -8,7 +8,7 @@ Root Cellar reduces food waste by tracking freezer/pantry items and surfacing ex
 ()
 
 ## 2) Create a virtual device (emulator)
-- Device Manager → Create device → Pixel 7 (or similar) → choose a system image → Finish.
+- Device Manager -> Create device -> Pixel 7 (or similar) -> choose a system image -> Finish.
 ()
 
 ## 3) Create a project
