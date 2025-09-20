@@ -1,0 +1,2 @@
+For Module 3 I created wireframes to design the Root Cellar app layout and navigation. These diagrams show the login flow, dashboard, inventory list, item detail, add/edit item forms, and settings. 
+(https://github.com/SkywalkerVisions/root-cellar/blob/main/Wireframes%20Module%203.pdf)
