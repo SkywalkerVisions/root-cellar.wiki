@@ -1,0 +1,5 @@
+In Lesson 6, I learned how Android apps use views to display images and how menus help guide users through an app. The main image-related views include ImageView, which displays a single image; ImageSwitcher, which lets the app switch between images with animations; and GridView, which organizes multiple images in a grid layout. Each of these views gives developers different ways to present visuals, depending on the purpose of the app.
+
+The lesson also explained the differences between Android menus. An Options Menu is tied to an activity and provides global actions, while a Context Menu is linked to a specific view and shows up when a user long-presses. I also learned about the WebView, which lets you embed a browser directly inside the app so that users can access web content without leaving.
+
+Overall, Lesson 6 showed how pictures and menus are essential for both design and usability. Pictures make an app more engaging, while menus and web views make it easier for users to navigate and interact with the content.
